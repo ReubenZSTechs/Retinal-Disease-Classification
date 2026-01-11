@@ -297,7 +297,7 @@ Contact : reuben.zachary.rz@gmail.com
 ---
 
 # License
-Distributed under the MIT License. See ```license.txt``` for more information
+Distributed under the MIT License. See ```LICENSE``` for more information
 
 <div align="right">
   <a href="#top">Back to top ⬆</a>
